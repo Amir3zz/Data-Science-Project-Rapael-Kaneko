@@ -1,0 +1,9 @@
+Primary_Service_Group,Orders,MAE_Hours,RMSE_Hours,Mean_Signed_Error_Hours,Median_Actual_Hours
+Footwear,15,29.253,33.128,29.253,72.017
+Dry Cleaning,14,7.98,11.716,-2.759,84.017
+Other Garments & Items,216,4.546,9.951,-1.725,72.017
+Carpet & Rugs,49,3.56,8.779,2.763,120.0
+Washing / Wash & Fold,476,1.102,5.344,-0.852,24.0
+Bedding & Linen,1292,0.87,3.513,0.122,72.017
+Ironing,663,0.428,4.731,-0.309,24.0
+Wash & Iron,2756,0.081,0.991,0.02,96.0

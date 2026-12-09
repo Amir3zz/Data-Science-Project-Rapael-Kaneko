@@ -1,0 +1,2 @@
+Hypothesis,Test,Statistic,P_Value,P_Value_Formatted,Effect_Size_Epsilon_Squared,Groups_Compared,Interpretation_at_0_05
+H1: service category and turnaround time,Kruskal-Wallis,16292.810889154029,0.0,< 0.001,0.4458689943917765,8,Evidence of a difference among at least two service-group distributions

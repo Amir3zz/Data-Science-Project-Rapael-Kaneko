@@ -1,0 +1,73 @@
+Feature,Feature_Type,Description
+Received_Year,Core,Numeric or cyclical order-intake predictor.
+Received_Weekday_Sin,Core,Numeric or cyclical order-intake predictor.
+Received_Weekday_Cos,Core,Numeric or cyclical order-intake predictor.
+Received_Month_Sin,Core,Numeric or cyclical order-intake predictor.
+Received_Month_Cos,Core,Numeric or cyclical order-intake predictor.
+Received_Hour_Sin,Core,Numeric or cyclical order-intake predictor.
+Received_Hour_Cos,Core,Numeric or cyclical order-intake predictor.
+Is_Weekend,Core,Numeric or cyclical order-intake predictor.
+Line_Item_Count,Core,Numeric or cyclical order-intake predictor.
+Unique_Service_Count,Core,Numeric or cyclical order-intake predictor.
+Qty_KG,Core,Numeric or cyclical order-intake predictor.
+Qty_PCS,Core,Numeric or cyclical order-intake predictor.
+Qty_Paket,Core,Numeric or cyclical order-intake predictor.
+Qty_M2,Core,Numeric or cyclical order-intake predictor.
+Qty_Stel,Core,Numeric or cyclical order-intake predictor.
+Qty_Pasang,Core,Numeric or cyclical order-intake predictor.
+Qty_Unit,Core,Numeric or cyclical order-intake predictor.
+Total_Item_Count,Core,Numeric or cyclical order-intake predictor.
+Has_Express_Service,Core,Numeric or cyclical order-intake predictor.
+Has_Dry_Cleaning,Core,Numeric or cyclical order-intake predictor.
+Has_Bedding_Linen,Core,Numeric or cyclical order-intake predictor.
+Has_Footwear,Core,Numeric or cyclical order-intake predictor.
+Primary_Service_Group,Core,Categorical predictor available at order intake.
+Invoice_Type,Core,Categorical predictor available at order intake.
+Service_Group_Count,Core,Numeric or cyclical order-intake predictor.
+ServiceGroup_01,Core,Multi-hot service-group indicator: Bedding & Linen.
+ServiceGroup_02,Core,Multi-hot service-group indicator: Carpet & Rugs.
+ServiceGroup_03,Core,Multi-hot service-group indicator: Dry Cleaning.
+ServiceGroup_04,Core,Multi-hot service-group indicator: Footwear.
+ServiceGroup_05,Core,Multi-hot service-group indicator: Ironing.
+ServiceGroup_06,Core,Multi-hot service-group indicator: Other Garments & Items.
+ServiceGroup_07,Core,Multi-hot service-group indicator: Wash & Iron.
+ServiceGroup_08,Core,Multi-hot service-group indicator: Washing / Wash & Fold.
+ServiceTop_01,Core,Indicator for individual service: cuci setrika reguler.
+ServiceTop_02,Core,"Indicator for individual service: bed cover uk besar (king, queen size)."
+ServiceTop_03,Core,Indicator for individual service: cuci setrika 3 kg.
+ServiceTop_04,Core,Indicator for individual service: setrika.
+ServiceTop_05,Core,Indicator for individual service: bed cover uk kecil (single).
+ServiceTop_06,Core,Indicator for individual service: cuci express 1 hari.
+ServiceTop_07,Core,Indicator for individual service: set bedcover+sprei double.
+ServiceTop_08,Core,Indicator for individual service: diskon selimut tipis.
+ServiceTop_09,Core,Indicator for individual service: cuci kering lipat.
+ServiceTop_10,Core,Indicator for individual service: kaos/t-shirt.
+ServiceTop_11,Core,Indicator for individual service: promo cuci setrika reguler.
+ServiceTop_12,Core,Indicator for individual service: selimut tipis.
+ServiceTop_13,Core,Indicator for individual service: kemeja.
+ServiceTop_14,Core,Indicator for individual service: karpet tebal/suede.
+ServiceTop_15,Core,Indicator for individual service: satu set bedcover+sprei single.
+ServiceTop_16,Core,Indicator for individual service: jacket.
+ServiceTop_17,Core,Indicator for individual service: gordyn.
+ServiceTop_18,Core,Indicator for individual service: jas/blazer.
+ServiceTop_19,Core,Indicator for individual service: matras protector double.
+ServiceTop_20,Core,Indicator for individual service: setrika express.
+ServiceTop_21,Core,Indicator for individual service: promo cuci reguler.
+ServiceTop_22,Core,Indicator for individual service: proporsional cuci setrika reguler.
+ServiceTop_23,Core,Indicator for individual service: celana panjang.
+ServiceTop_24,Core,Indicator for individual service: cuci setrika.
+ServiceTop_25,Core,Indicator for individual service: dress.
+ServiceTop_26,Core,Indicator for individual service: karpet bulu uk kecil.
+ServiceTop_27,Core,Indicator for individual service: bed cover jumbo.
+ServiceTop_28,Core,Indicator for individual service: bantal kecil.
+ServiceTop_29,Core,Indicator for individual service: bantal/guling bayi.
+ServiceTop_30,Core,Indicator for individual service: bantal/guling besar.
+Other_Service_Count,Core,Numeric or cyclical order-intake predictor.
+Net_Known_Service_Count,Network-derived,Calculated from the service co-occurrence graph built from training data only.
+Net_Unseen_Service_Count,Network-derived,Calculated from the service co-occurrence graph built from training data only.
+Net_Mean_Weighted_Degree,Network-derived,Calculated from the service co-occurrence graph built from training data only.
+Net_Max_Weighted_Degree,Network-derived,Calculated from the service co-occurrence graph built from training data only.
+Net_Mean_Degree_Centrality,Network-derived,Calculated from the service co-occurrence graph built from training data only.
+Net_Mean_Betweenness_Centrality,Network-derived,Calculated from the service co-occurrence graph built from training data only.
+Net_Community_Count,Network-derived,Calculated from the service co-occurrence graph built from training data only.
+Net_Internal_Cooccurrence_Weight,Network-derived,Calculated from the service co-occurrence graph built from training data only.

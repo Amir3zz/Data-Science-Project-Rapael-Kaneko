@@ -1,0 +1,3 @@
+Feature_Set,Model,Validation_MAE_Hours,Validation_RMSE_Hours,Validation_R2
+Core features only,Random Forest,1.0627590770383113,5.068417665025964,0.9610890149787604
+Core + network features,Random Forest,0.7430426801436376,3.8143803772272933,0.9779618349006988

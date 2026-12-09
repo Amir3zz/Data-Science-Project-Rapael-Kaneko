@@ -1,0 +1,9 @@
+Year,Orders_in_Main_Sheets,Service_Detail_Rows,Orders_Kept_in_Cleaned_Dataset,Legacy_0_1_Min_Log_Records,New_0_1_Min_Records_Quarantined,Orders_with_Multiple_Service_Lines,Median_Turnaround_Hours,Mean_Turnaround_Hours,Minimum_Turnaround_Hours,Maximum_Turnaround_Hours,Orders_2_to_59_Minutes
+2019,2004,2899,2004,48,0,636,48.0,51.62,24.0,168.0,0
+2020,5412,7345,5412,33,0,1280,96.0,82.48,24.0,120.0,0
+2021,4871,6529,4871,36,0,1131,96.0,81.13,24.0,120.0,0
+2022,6032,8044,6032,28,0,1442,96.0,81.75,24.0,120.0,0
+2023,5240,6960,5210,0,30,1261,96.0,81.28,24.0,120.05,0
+2024,4638,6308,4612,0,26,1171,96.0,81.74,24.0,120.13,0
+2025,4777,6447,4755,0,22,1172,96.0,81.12,0.05,120.13,1
+2026,3676,4877,3639,0,37,880,96.0,77.68,24.0,120.03,0

@@ -1,0 +1,10 @@
+Check,Result
+Raw order rows,36535
+Unique order IDs,36535
+Duplicate order IDs,0
+Missing received timestamps,0
+Missing ready timestamps,0
+Missing recorded turnaround target,0
+Timestamp-target mismatch > 1 minute,0
+Rows flagged for review,1
+Short-turnaround review workbook rows,260

@@ -1,0 +1,22 @@
+{
+  "selected_model_name": "Random Forest + Network Features",
+  "model_kind": "sklearn_pipeline",
+  "target": "Turnaround_Hours",
+  "target_unit": "hours",
+  "training_rows_initial": 25573,
+  "validation_rows": 5480,
+  "test_rows": 5481,
+  "final_fit_rows": 25573,
+  "split_method": "chronological 70/15/15 by Received_At",
+  "test_start": "2025-08-07 10:08:00",
+  "test_end": "2026-11-29 16:56:00",
+  "test_metrics": {
+    "MAE_Hours": 0.7046603124157221,
+    "RMSE_Hours": 4.066350716241773,
+    "R2": 0.9786713691971302,
+    "Mean_Signed_Error_Hours": -0.04310126149662983
+  },
+  "validation_selected_mae_hours": 0.7430426801436376,
+  "excluded_flagged_rows": 1,
+  "network_features_used_in_final_model": true
+}
